@@ -21,13 +21,13 @@ draft: false
 
 ## Ingredients
 
-## Topping
+### Topping
 
 -1/2 cup (100g) packed light or dark brown sugar
 -1/2 cup (67g) chopped walnuts (or pecans)
 -1 teaspoon ground cinnamon
 
-## Muffins
+### Muffins
 -1 and 3/4 cups (219g) all-purpose flour 
 -1 teaspoon baking soda
 -1 teaspoon baking powder

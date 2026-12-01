@@ -42,6 +42,23 @@ draft: false
 -1/4 cup (60ml) milk, at room temperature
 -1 and 1/2 cups (210g) fresh or frozen blueberries
 
+
+<div class="affiliate-card">
+  <h3>Silicone Muffin Baking Cups</h3>
+  <p>
+    Make baking and serving homemade blueberry muffins
+    easy with these muffin cups.
+  </p>
+  <a
+    class="affiliate-button"
+    href="https://www.amazon.ca/dp/B0912CNYR6?_encoding=UTF8&th=1&linkCode=ll2&tag=silkenvalleyl-20&linkId=5f211ec205a395079d58025a1c83cfd8&gaOptInStatus=true&ref_=as_li_ss_tl"
+    rel="sponsored nofollow noopener"
+  >
+    Silicone Muffin Cups
+  </a>
+</div>
+
+
 ## Instructions
 
 Preheat oven to 425°F (218°C). Line a 12-count muffin pan with muffin liners. Set aside.
@@ -54,3 +71,52 @@ For the topping: In a small bowl, mix all of the topping ingredients together. S
 Spoon the batter into (sprayed) liners, filling them all the way to the top. Spoon brown sugar topping on each, gently pressing it down into the surface so it sticks. Bake for 5 minutes at 425°F and then, keeping the muffins in the oven, reduce the oven temperature to 350°F (177°C). Bake for an additional 20 minutes or until a toothpick inserted in the center comes out clean. Allow the muffins to cool for 10 minutes in the pan set on a cooling rack, then transfer the muffins directly to the rack to continue cooling.
 Muffins stay fresh covered at room temperature for a few days or in the refrigerator for up to 1 week
 
+<style>
+.muffin-affiliate {
+  background: #fcf3f5;
+  border: 1px solid #efd5dc;
+  border-radius: 16px;
+  padding: 28px;
+  margin: 32px 0;
+  text-align: center;
+  box-shadow: 0 4px 14px rgba(120, 70, 85, 0.07);
+}
+
+.muffin-affiliate .eyebrow {
+  color: #a94f6b;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.muffin-affiliate h3 {
+  color: #704454;
+  font-size: 1.45rem;
+  margin: 0 0 12px;
+}
+
+.muffin-affiliate p {
+  color: #66545a;
+  line-height: 1.7;
+  max-width: 580px;
+  margin: 0 auto 20px;
+}
+
+.muffin-affiliate .affiliate-button {
+  display: inline-block;
+  background: #c76b85;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.muffin-affiliate .affiliate-button:hover {
+  background: #a94f6b;
+  transform: translateY(-2px);
+}
+</style>

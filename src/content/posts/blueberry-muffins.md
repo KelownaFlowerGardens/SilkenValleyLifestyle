@@ -3,8 +3,10 @@ title: "Blueberry Muffins"
 description: "The most yummy blueberry muffin recipe"
 pubDate: 2026-12-01
 category:
-  - dessert
+  - desserts
+  - baking
   - recipes
+  - recent 
 draft: false
 ---
 

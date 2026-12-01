@@ -46,11 +46,9 @@ draft: false
 <div class="affiliate-card muffin-affiliate">
   <div class="affiliate-card-content">
     <p class="eyebrow">Baking Essentials</p>
-    <h3>Silicone Muffin Baking Cups</h3>
     <p>
-      Make homemade blueberry muffins even more enjoyable
-      with convenient baking cups. A lovely kitchen essential
-      for everyday baking.
+      Make baking even more enjoyable
+      with convenient baking cups.
     </p>
     <a
       class="affiliate-button"

@@ -1,12 +1,11 @@
 ---
-title: "Blueberry Muffins"
-description: "The most yummy blueberry muffin recipe"
+title: "Wholesome Blueberry Muffins"
+description: "Soft, wholesome blueberry muffins made with whole-wheat pastry flour and Greek yogurt."
 pubDate: 2026-12-01
 category:
   - desserts
   - baking
   - recipes
-  - recent 
 draft: false
 ---
 

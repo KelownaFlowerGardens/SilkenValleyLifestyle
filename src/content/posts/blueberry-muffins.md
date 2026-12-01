@@ -43,20 +43,26 @@ draft: false
 -1 and 1/2 cups (210g) fresh or frozen blueberries
 
 
-<div class="affiliate-card">
-  <h3>Silicone Muffin Baking Cups</h3>
-  <p>
-    Make baking and serving homemade blueberry muffins
-    easy with these muffin cups.
-  </p>
-  <a
-    class="affiliate-button"
-    href="https://www.amazon.ca/dp/B0912CNYR6?_encoding=UTF8&th=1&linkCode=ll2&tag=silkenvalleyl-20&linkId=5f211ec205a395079d58025a1c83cfd8&gaOptInStatus=true&ref_=as_li_ss_tl"
-    rel="sponsored nofollow noopener"
-  >
-    Silicone Muffin Cups
-  </a>
+<div class="affiliate-card muffin-affiliate">
+  <div class="affiliate-card-content">
+    <p class="eyebrow">Baking Essentials</p>
+    <h3>Silicone Muffin Baking Cups</h3>
+    <p>
+      Make homemade blueberry muffins even more enjoyable
+      with convenient baking cups. A lovely kitchen essential
+      for everyday baking.
+    </p>
+    <a
+      class="affiliate-button"
+       href="https://www.amazon.ca/dp/B0912CNYR6?_encoding=UTF8&th=1&linkCode=ll2&tag=silkenvalleyl-20&linkId=5f211ec205a395079d58025a1c83cfd8&gaOptInStatus=true&ref_=as_li_ss_tl"
+      target="_blank"
+      rel="sponsored nofollow noopener"
+    >
+      Silicone Muffin Cups 
+    </a>
+  </div>
 </div>
+
 
 
 ## Instructions

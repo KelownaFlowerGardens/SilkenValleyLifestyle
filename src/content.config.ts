@@ -18,8 +18,9 @@ const categoryEnum = z.enum([
   'home-workouts',
   'low-impact',
 
-  'cat-care',
-  'cat-nutrition',
+  'cats',
+  'care',
+  'nutrition',
   'health',
   'behaviour',
 

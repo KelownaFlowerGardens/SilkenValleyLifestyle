@@ -408,7 +408,7 @@ draft: false
     </nav>
 
   </article>
-
+<style>
   /* WINTER GARDENING BLOG ARTICLE */
 
 .winter-article {
@@ -594,3 +594,4 @@ draft: false
     width: 100%;
   }
 }
+</style>

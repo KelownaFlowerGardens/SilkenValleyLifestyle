@@ -37,7 +37,7 @@ const posts = defineCollection({
         'cat-care',
         'cat-nutrition',
         'health',
-        'behaviour'.
+        'behaviour',
         'gardening',
         'garden-design',
         'flowers',

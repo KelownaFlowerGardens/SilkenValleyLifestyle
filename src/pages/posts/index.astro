@@ -27,23 +27,7 @@ const posts = (await getCollection('posts', ({ data }) => !data.draft))
 
     <ul class="post-list">
 
-      <li>
-        <a href="/gardening/seasonal-gardening/winter-gardening/">
-          <strong>
-            Winterize Roses in Containers: Three Methods for Protecting Your Roses Through Winter
-          </strong>
-        </a>
-
-        <div class="meta">
-          Gardening · Winter Gardening · December 8, 2026
-        </div>
-
-        <p>
-          Practical methods for protecting container-grown
-          roses through winter, including burying pots, moving roses indoors,
-          and overwintering them outdoors.
-        </p>
-      </li>
+ 
 
       {posts.map((post) => (
         <li>

@@ -9,13 +9,6 @@ draft: false
 ---
 
 
-<BaseLayout
-  title="Winter Gardening: How to Winterize Container Roses | Silken Valley Lifestyle"
-  description="Discover three practical methods for protecting container-grown roses through winter, including burying containers, indoor storage, and outdoor winter protection."
-  heroTitle="Winter Gardening"
-  heroText="Seasonal advice for protecting plants and preparing your garden for winter."
-  heroCompact={true}
->
   <article class="winter-article">
 
     <header class="article-header">
@@ -415,177 +408,189 @@ draft: false
     </nav>
 
   </article>
-</BaseLayout>
 
-<style>
-  .winter-article {
-    max-width: 900px;
-    margin: 0 auto;
-  }
+  /* WINTER GARDENING BLOG ARTICLE */
 
-  .article-header {
-    margin-bottom: 2rem;
-    padding: 2.25rem;
-    text-align: center;
-    background: var(--rose-wash);
-    border: 1px solid var(--border);
-    border-radius: 16px;
-  }
+.winter-article {
+  max-width: 900px;
+  margin: 2rem auto;
+  color: var(--text);
+}
 
-  .eyebrow {
-    color: var(--accent-dark);
-    font-size: .82rem;
-    font-weight: 700;
-    letter-spacing: .12em;
-    text-transform: uppercase;
-  }
+.winter-article .article-header {
+  margin-bottom: 2rem;
+  padding: 2.25rem;
+  text-align: center;
+  background: var(--rose-wash);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
 
-  .article-header h1 {
-    color: var(--accent-dark);
-    line-height: 1.3;
-    margin: .75rem 0 1rem;
-  }
+.winter-article .article-header h1 {
+  color: var(--accent-dark);
+  line-height: 1.3;
+  margin: .75rem 0 1rem;
+}
 
-  .article-intro {
-    max-width: 720px;
-    margin: 0 auto;
-    color: var(--muted);
-    font-size: 1.05rem;
-    line-height: 1.8;
-  }
+.winter-article .article-intro {
+  max-width: 720px;
+  margin: 0 auto;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
 
-  .article-section {
-    margin-bottom: 1.5rem;
-    padding: 2rem;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    box-shadow: 0 3px 12px rgba(90, 50, 65, .04);
-  }
+.winter-article .article-section {
+  margin-bottom: 1.5rem;
+  padding: 2rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 3px 12px rgba(90, 50, 65, .04);
+}
 
-  .article-section p {
-    line-height: 1.9;
-    margin: 0 0 1.2rem;
-  }
+.winter-article .article-section p {
+  line-height: 1.9;
+  margin: 0 0 1.2rem;
+  color: var(--text);
+  text-align: left;
+}
 
-  .article-section p:last-child {
-    margin-bottom: 0;
-  }
+.winter-article .article-section p:last-child {
+  margin-bottom: 0;
+}
 
-  .article-section h2 {
-    margin-top: .25rem;
-    margin-bottom: 1.25rem;
-    color: var(--accent-dark);
-    line-height: 1.4;
-  }
+.winter-article .article-section h2 {
+  margin-top: .25rem;
+  margin-bottom: 1.25rem;
+  color: var(--accent-dark);
+  line-height: 1.4;
+  text-align: left;
+}
 
-  .article-section h3 {
-    margin-top: 2rem;
-    margin-bottom: .85rem;
-    color: var(--accent-dark);
-    font-size: 1.25rem;
-  }
+.winter-article .article-section h3 {
+  margin-top: 2rem;
+  margin-bottom: .85rem;
+  color: var(--accent-dark);
+  font-size: 1.25rem;
+  text-align: left;
+}
 
-  .method-section {
-    scroll-margin-top: 1.5rem;
-  }
+.winter-article .method-section {
+  scroll-margin-top: 1.5rem;
+}
 
-  .winter-step {
-    margin-top: 1.5rem;
-    padding: 1.5rem;
-    background: var(--rose-wash);
-    border: 1px solid var(--border);
-    border-left: 4px solid var(--accent);
-    border-radius: 10px;
-  }
+.winter-article .winter-step {
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  background: var(--rose-wash);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 10px;
+}
 
-  .winter-step h4 {
-    margin: 0 0 1rem;
-    color: var(--accent-dark);
-    font-size: 1.1rem;
-  }
+.winter-article .winter-step h4 {
+  margin: 0 0 1rem;
+  color: var(--accent-dark);
+  font-size: 1.1rem;
+}
 
-  .winter-step p {
-    line-height: 1.85;
-  }
+.winter-article .winter-step p {
+  line-height: 1.85;
+}
 
-  .conclusion {
-    background: var(--rose-wash);
-  }
+.winter-article .affiliate-card {
+  max-width: 650px;
+  margin: 30px auto;
+  padding: 24px;
+  background: var(--rose-wash);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  text-align: center;
+}
 
-  .article-navigation {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: .85rem;
-    margin: 2rem 0;
-  }
+.winter-article .affiliate-card p:first-child {
+  color: var(--accent-dark);
+  font-size: 1.1rem;
+  font-weight: 700;
+}
 
-  .article-navigation a {
-    display: inline-block;
-    padding: .75rem 1.2rem;
-    background: var(--accent-dark);
-    color: #ffffff;
-    border-radius: 8px;
-    font-weight: 600;
-    text-decoration: none;
-    text-align: center;
-  }
+.winter-article .affiliate-card p {
+  margin: 0 0 12px;
+  line-height: 1.7;
+}
 
-  .article-navigation a:hover {
-    background: var(--accent);
-    color: #ffffff;
-  }
-
-  @media (max-width: 700px) {
-    .article-header,
-    .article-section {
-      padding: 1.25rem;
-    }
-
-    .article-header h1 {
-      font-size: 1.65rem;
-    }
-
-    .winter-step {
-      padding: 1.1rem;
-    }
-
-    .article-navigation {
-      flex-direction: column;
-    }
-
-    .article-navigation a {
-      width: 100%;
-      box-sizing: border-box;
-    }
-  }
-
-/* Amazon Affiliate Button */
-.affiliate-button {
+.winter-article a.affiliate-button {
   display: inline-block;
   margin-top: 12px;
   padding: 13px 30px;
   background: linear-gradient(135deg, #c76b85, #a94f6b);
-  color: #ffffff;
+  color: #ffffff !important;
   border: 1px solid #a94f6b;
   border-radius: 30px;
   text-decoration: none;
-  font-size: 0.95rem;
+  font-size: .95rem;
   font-weight: 600;
-  letter-spacing: 0.3px;
-  box-shadow: 0 4px 10px rgba(169, 79, 107, 0.18);
-  transition: all 0.25s ease;
+  letter-spacing: .3px;
+  box-shadow: 0 4px 10px rgba(169, 79, 107, .18);
+  transition: all .25s ease;
 }
 
-.affiliate-button:hover {
+.winter-article a.affiliate-button:hover {
   background: #ffffff;
-  color: #a94f6b;
+  color: #a94f6b !important;
   border-color: #a94f6b;
-  box-shadow: 0 5px 14px rgba(169, 79, 107, 0.22);
   transform: translateY(-2px);
+  box-shadow: 0 5px 14px rgba(169, 79, 107, .22);
 }
 
-</style>
+.winter-article .conclusion {
+  background: var(--rose-wash);
+}
 
+.winter-article .article-navigation {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .85rem;
+  margin: 2rem 0;
+}
 
+.winter-article .article-navigation a {
+  display: inline-block;
+  padding: .75rem 1.2rem;
+  background: var(--accent-dark);
+  color: #ffffff;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+}
+
+.winter-article .article-navigation a:hover {
+  background: var(--accent);
+  color: #ffffff;
+}
+
+@media (max-width: 700px) {
+  .winter-article .article-header,
+  .winter-article .article-section {
+    padding: 1.25rem;
+  }
+
+  .winter-article .article-header h1 {
+    font-size: 1.65rem;
+  }
+
+  .winter-article .winter-step {
+    padding: 1.1rem;
+  }
+
+  .winter-article .article-navigation {
+    flex-direction: column;
+  }
+
+  .winter-article .article-navigation a {
+    width: 100%;
+  }
+}

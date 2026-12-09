@@ -1,15 +1,5 @@
----
-title: "Winterize Roses in Containers: Methods for Protecting Your Roses Through Winter"
-description: "A practical guide to burying container roses, storing them indoors, and protecting them outdoors through winter."
-pubDate: 2026-12-08
-category:
-  - gardening
-  - garden-care
-draft: false
----
+<article class="winter-article">
 
-
-  <article class="winter-article">
 
     <header class="article-header">
       <p class="eyebrow">Seasonal Gardening · Winter</p>

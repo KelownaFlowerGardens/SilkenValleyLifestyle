@@ -806,4 +806,30 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
       padding: 1.5rem;
     }
   }
+/* Winter Gardening Button */
+
+.winter-garden-button-wrap {
+  margin-top: 1.5rem;
+  text-align: center;
+}
+
+.winter-garden-button {
+  display: inline-block;
+  padding: .75rem 1.5rem;
+  background: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 25px;
+  color: #ffffff;
+  font-size: .95rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background .2s ease, transform .2s ease;
+}
+
+.winter-garden-button:hover {
+  background: var(--accent-dark);
+  border-color: var(--accent-dark);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
 </style>

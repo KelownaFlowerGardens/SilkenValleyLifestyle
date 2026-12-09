@@ -13,7 +13,7 @@ draft: false
 
     <header class="article-header">
       <p class="eyebrow">Seasonal Gardening · Winter</p>
-      <h1>How to Winterize Roses in Containers: Three Methods for Protecting Your Roses Through Winter</h1>
+      <h1>Winterize Roses in Containers: Three Methods for Protecting Your Roses Through Winter</h1>
       <p class="article-intro">
         Container-grown roses offer wonderful versatility, allowing even gardeners
         with limited space to enjoy their beauty. With thoughtful preparation,
@@ -35,7 +35,7 @@ draft: false
       </p>
 
       <p>
-        I understand this frustration firsthand. Before discovering the methods outlined below, I lost several beautiful roses to the rigours of winter. Through experience, I have developed three approaches that have proven effective in most circumstances, provided the instructions are followed carefully.
+        I understand this initial frustration. Before discovering the methods outlined below, I lost several beautiful roses to the rigours of winter. Through experience, I have developed three approaches that have proven effective in most circumstances, provided the instructions are followed carefully.
       </p>
 
       <p>

@@ -11,7 +11,7 @@ draft: false
 # Classic Black Forest Cake
 
 <img
-  src="/images/BFC.jpg"
+  src="src/images/BFC.jpg"
   alt="Fluffy Whipped Chocolate Cake"
   class="cake-feature-image"
 />

@@ -874,5 +874,15 @@ button:hover,
     width: 100%;
   }
 }
+/* Black Forest Cake Feature Image */
 
+.cake-feature-image {
+  display: block;
+  width: 100%;
+  max-width: 850px;
+  height: auto;
+  margin: 1.5rem auto 2rem;
+  border-radius: 12px;
+  object-fit: cover;
+}
 

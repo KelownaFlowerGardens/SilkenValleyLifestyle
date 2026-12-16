@@ -885,4 +885,21 @@ button:hover,
   border-radius: 12px;
   object-fit: cover;
 }
+.affiliate-button {
+  display: inline-block;
+  margin-top: .75rem;
+  padding: .75rem 1.4rem;
+  background: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 25px;
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background .2s ease;
+}
+
+.affiliate-button:hover {
+  background: var(--accent-dark);
+  color: #ffffff;
+}
 

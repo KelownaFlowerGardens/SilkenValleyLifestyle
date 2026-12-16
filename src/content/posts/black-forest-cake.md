@@ -23,8 +23,8 @@ A timeless German dessert, Black Forest Cake is an indulgent celebration of rich
 - **Course:** Dessert
 - **Cuisine:** German
 - **Prep Time:** 2 hours
-- **Cook Time:** 45 minutes
-- **Total Time:** 2 hours 45 minutes
+- **Cook Time:** 50 minutes
+- **Total Time:** 2 hours 50 minutes
 - **Servings:** 10
 - **Calories:** 774 kcal per serving
 
@@ -40,19 +40,21 @@ A timeless German dessert, Black Forest Cake is an indulgent celebration of rich
 - 1 teaspoon salt
 - ½ cup vegetable oil
 - 1 cup buttermilk, at room temperature
-- 1 cup hot water or freshly brewed hot coffee
-- 2 large eggs
+- 1 cup hot water or coffee
+- 2 large eggs, at room temperature
 - 2 teaspoons vanilla extract
 
 ### Cherry Syrup
 
 - ½ cup granulated sugar
 - ½ cup water
-- ¼ cup cherry syrup 
+- ¼ cup cherry syrup
+  
+- OR 1 (oz)can of Maraschino Cherries 
 
 ### Whipped Cream Frosting
 
-- 3 cups cold whipping cream
+- 2½ cups cold whipping cream
 - ¼ cup powdered sugar, sifted
 
 ### Chocolate Bark
@@ -69,12 +71,12 @@ A timeless German dessert, Black Forest Cake is an indulgent celebration of rich
 
 ### 1. Prepare the Chocolate Cake
 
-1. Preheat the oven to 350°F (175°C). Grease two 8-inch round cake pans, dust lightly with cocoa powder, and line the bottoms with parchment paper.
-2. In the bowl of a stand mixer fitted with a paddle attachment, combine the flour, sugar, cocoa powder, baking soda, baking powder, and salt. Mix until evenly incorporated.
-3. In a separate bowl, whisk together the vegetable oil, buttermilk, hot water or coffee, eggs, and vanilla extract. Gradually add the hot liquid to avoid cooking the eggs.
-4. Pour the wet ingredients into the dry ingredients and mix on medium speed for approximately 2–3 minutes, until the batter is smooth and well combined. The batter will be quite thin; this is perfectly normal.
+1. Preheat the oven to 350°F (175°C). Grease the inner sides of two 8-inch round cake pans, line the bottoms with parchment paper and dust lightly with cocoa powder.
+2. In the bowl of a stand mixer fitted with a paddle attachment, combine dry ingredients; flour, sugar, cocoa powder, baking soda, baking powder, and salt. Mix on low until evenly incorporated.
+3. In a separate bowl, whisk together the vegetable oil, buttermilk, water or coffee, eggs, and vanilla extract. Add the hot liquid slowly to avoid cooking the eggs.
+4. Pour the wet ingredients into the dry ingredients and mix on medium speed for 3 minutes, until the batter is smooth and well combined, do not over-mix. The batter will be quite thin and runny; this is perfectly normal.
 5. Divide the batter evenly between the prepared cake pans. Using a kitchen scale can help ensure that both layers bake to the same height.
-6. Bake for approximately 45 minutes, or until a cake tester inserted into the centre comes out mostly clean.
+6. Bake for approximately 50 minutes, or until a cake tester inserted into the centre comes out mostly clean.
 7. Allow the cakes to cool in their pans for 10 minutes before carefully turning them out onto wire racks. Leave to cool completely before assembling.
 
 ### 2. Prepare the Cherry Syrup
@@ -96,14 +98,14 @@ For best results, use a thoroughly chilled bowl and whisk attachment to help the
 
 1. Melt the chopped dark chocolate using a double boiler, or in the microwave in 20-second intervals, stirring between each interval until smooth.
 2. Using a large offset spatula, spread the melted chocolate into a thin, even layer over a large sheet of parchment paper.
-3. Beginning at the shorter edge, carefully roll the parchment into a loose cylinder.
-4. Place the rolled parchment on a baking sheet and refrigerate or freeze until the chocolate has completely hardened.
-5. Once firm, gently unroll the parchment to create delicate, irregular pieces of chocolate bark.
+3. Place the baking sheet with chocolate in the freezer until the chocolate is completely solid again.
+4. Once firm, gently unroll the parchment paper from the thin chocolate piece.
+5. Cut down the middle to create delicate, irregular pieces of chocolate bark.
 
 ### 5. Assemble the Cake
 
 1. Once completely cooled, carefully slice each cake layer horizontally in half, creating four even layers.
-2. Place the first cake layer on a cake stand or serving plate. Generously brush the surface with the cooled cherry liqueur syrup.
+2. Place the first cake layer on a cake stand or serving plate. Generously brush the surface with the cooled cherry syrup.
 3. Spread approximately one cup of whipped cream evenly over the cake layer.
 4. Arrange approximately one cup of halved cherries over the cream, gently pressing them into the filling.
 5. Position the next cake layer on top and repeat the process, brushing each layer with syrup before adding the whipped cream and cherries.

@@ -11,8 +11,8 @@ draft: false
 # Classic Black Forest Cake
 
 <img
-  src="src/images/BFC.jpg"
-  alt="Fluffy Whipped Chocolate Cake"
+  src="/images/BFC.jpg"
+  alt="Classic Black Forest Cake with whipped cream and cherries"
   class="cake-feature-image"
 />
 
@@ -50,7 +50,7 @@ A timeless German dessert, Black Forest Cake is an indulgent celebration of rich
 - ½ cup water
 - ¼ cup cherry syrup
   
-- OR 1 (oz)can of Maraschino Cherries 
+- *OR 1 (540mL) can of Maraschino Cherries
 
 ### Whipped Cream Frosting
 
@@ -105,7 +105,7 @@ For best results, use a thoroughly chilled bowl and whisk attachment to help the
 ### 5. Assemble the Cake
 
 1. Once completely cooled, carefully slice each cake layer horizontally in half, creating four even layers.
-2. Place the first cake layer on a cake stand or serving plate. Generously brush the surface with the cooled cherry syrup.
+2. Place the first cake layer on a cake stand or serving plate. Generously brush the surface with the cooled cherry syrup *or Maraschino Cherries.
 3. Spread approximately one cup of whipped cream evenly over the cake layer.
 4. Arrange approximately one cup of halved cherries over the cream, gently pressing them into the filling.
 5. Position the next cake layer on top and repeat the process, brushing each layer with syrup before adding the whipped cream and cherries.
@@ -123,6 +123,5 @@ Serve chilled and enjoy the beautiful combination of rich chocolate, sweet cherr
 ## Tips
 
 - **The cake batter:** Do not be concerned if the batter appears unusually thin. This is intentional. The cakes rise considerably during baking and may nearly double in height.
-- **Cake pans:** The original recipe recommends two 8 × 2-inch round cake pans. Springform pans are not recommended.
 - **Cooling:** Ensure the cake layers are completely cool before slicing and assembling, as warm cake can cause the whipped cream to soften.
 - **Whipped cream:** Keep the frosting chilled until needed to help maintain its consistency during assembly.

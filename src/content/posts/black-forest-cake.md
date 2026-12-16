@@ -12,6 +12,12 @@ draft: false
 
 # Classic Black Forest Cake
 
+<img
+  src="/images/BFC.jpg"
+  alt="Fluffy Whipped Chocolate Cake"
+  class="cake-feature-image"
+/>
+
 A timeless German dessert, Black Forest Cake is an indulgent celebration of rich chocolate, luscious cherries, and delicate whipped cream. Moist layers of chocolate cake are brushed with a fragrant cherry liqueur syrup, then filled with fresh cherries and clouds of lightly sweetened whipped cream. Finished with delicate chocolate curls and decorative cherries, this beautiful cake makes an elegant centrepiece for celebrations, special occasions, or an unforgettable dessert shared with family and friends.
 
 ## Recipe Details

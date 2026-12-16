@@ -1,12 +1,10 @@
 ---
-title: "Classic Black Forest Cake"
-description: "An elegant German dessert featuring rich chocolate cake, fresh cherries, fragrant cherry liqueur syrup, and delicate whipped cream frosting."
+title: "Black Forest Cake"
+description: "A classic German chocolate cake layered with cherries and whipped cream."
 pubDate: 2026-12-16
-category: 
-
- -recipes
- -desserts
- 
+category:
+  - recipes
+  - desserts
 draft: false
 ---
 

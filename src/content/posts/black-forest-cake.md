@@ -18,6 +18,13 @@ draft: false
 
 A timeless German dessert, Black Forest Cake is an indulgent celebration of rich chocolate, luscious cherries, and delicate whipped cream. Moist layers of chocolate cake are brushed with a fragrant cherry liqueur syrup, then filled with fresh cherries and clouds of lightly sweetened whipped cream. Finished with delicate chocolate curls and decorative cherries, this beautiful cake makes an elegant centrepiece for celebrations, special occasions, or an unforgettable dessert shared with family and friends.
 
+**Recommended Baking Equipment**
+
+
+<a class="https://www.amazon.ca/Bakeley-Springform-Cheesecake-Non-Stick-Removable/dp/B0GDXHPC82?crid=23A2WPA8AJVNV&dib=eyJ2IjoiMSJ9.2UYV24NGdYLNpPA98dOzoTz5aip92ghCZF-aIKQ0PVbM3Qto4QcKOfveu4P1vLzhm92jLg0ys_5ze-tDBM5M7i-VEcdJ3sdgWWAIjOjW96u69fZJGrlsZTcaWYy1RkIgNUqR70hmnhwsRLuplZGZ92LOZarR6IaCZFSUPqweWD-leKdTMnkb2YiCrMejAL8F-4lAL9tlmpNzwWxdh9rKqHpIRnt89XBYDFmvE6GQqpd7jjPTM86reuOn97Q55gIypLmJGmAGy_DTjQz8GyzKQXDT9eM8E8Jrq2ZOMx-rSA0.XVSPOeudd6gxpbYNXaxlZmJIDadHBR4JYxEqtsq_yZg&dib_tag=se&keywords=springform%2Bpan&qid=1797439426&sprefix=springform%2Bpa%2Caps%2C606&sr=8-12-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9tdGY&th=1&linkCode=ll2&tag=silkenvalleyl-20&linkId=8352635f4d85aa6a75303266ab3ff16d&gaOptInStatus=true&ref_=as_li_ss_tl">Springform Baking Pan→</a>
+
+
+
 ## Recipe 
 
 - **Course:** Dessert

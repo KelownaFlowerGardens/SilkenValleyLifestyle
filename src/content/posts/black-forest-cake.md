@@ -18,14 +18,14 @@ draft: false
 
 A timeless German dessert, Black Forest Cake is an indulgent celebration of rich chocolate, luscious cherries, and delicate whipped cream. Moist layers of chocolate cake are brushed with a fragrant cherry liqueur syrup, then filled with fresh cherries and clouds of lightly sweetened whipped cream. Finished with delicate chocolate curls and decorative cherries, this beautiful cake makes an elegant centrepiece for celebrations, special occasions, or an unforgettable dessert shared with family and friends.
 
-## Recipe Details
+## Recipe 
 
 - **Course:** Dessert
 - **Cuisine:** German
 - **Prep Time:** 2 hours
 - **Cook Time:** 45 minutes
 - **Total Time:** 2 hours 45 minutes
-- **Servings:** Not specified in the original recipe
+- **Servings:** 10
 - **Calories:** 774 kcal per serving
 
 ## Ingredients
@@ -44,11 +44,11 @@ A timeless German dessert, Black Forest Cake is an indulgent celebration of rich
 - 2 large eggs
 - 2 teaspoons vanilla extract
 
-### Cherry Liqueur Syrup
+### Cherry Syrup
 
 - ½ cup granulated sugar
 - ½ cup water
-- ¼ cup cherry liqueur
+- ¼ cup cherry syrup 
 
 ### Whipped Cream Frosting
 
@@ -77,7 +77,7 @@ A timeless German dessert, Black Forest Cake is an indulgent celebration of rich
 6. Bake for approximately 45 minutes, or until a cake tester inserted into the centre comes out mostly clean.
 7. Allow the cakes to cool in their pans for 10 minutes before carefully turning them out onto wire racks. Leave to cool completely before assembling.
 
-### 2. Prepare the Cherry Liqueur Syrup
+### 2. Prepare the Cherry Syrup
 
 1. Combine the sugar and water in a small saucepan.
 2. Stir and bring to a boil, then allow the mixture to simmer for approximately one minute.
@@ -118,7 +118,7 @@ Refrigerate until ready to serve, allowing the layers and filling to settle befo
 
 Serve chilled and enjoy the beautiful combination of rich chocolate, sweet cherries, fragrant liqueur, and light whipped cream.
 
-## Recipe Notes
+## Tips
 
 - **The cake batter:** Do not be concerned if the batter appears unusually thin. This is intentional. The cakes rise considerably during baking and may nearly double in height.
 - **Cake pans:** The original recipe recommends two 8 × 2-inch round cake pans. Springform pans are not recommended.

@@ -26,6 +26,7 @@ This festive winter salad brings together crisp seasonal greens, vibrant citrus,
 - 1¼ cups orange segments (mandarins, clementines, or tangerines)
 - ½ cup dried cranberries
 - ½ cup crumbled feta cheese
+- ½ cup cherry tomatoes
 - ½ cup toasted walnuts, roughly chopped
 
 ### For the Dressing
@@ -55,7 +56,7 @@ This festive winter salad brings together crisp seasonal greens, vibrant citrus,
 
 1. **Arrange the Greens:** Place a cup in the centre of a large serving platter, arrange kale around serving platter. Arrange them in a circular formation creating the appearance of a wreath.
 
-2. **Add the Garnishes:** Distribute the orange segments, dried cranberriess, crumbled feta, and chopped walnuts evenly over the greens. Arrange the ingredients thoughtfully to create an attractive balance of colour and texture, reminiscent of festive holiday decorations.
+2. **Add the Garnishes:** Distribute the orange segments, dried cranberries, cherry tomatoes, crumbled feta, and chopped walnuts evenly over the greens. Arrange the ingredients thoughtfully to create an attractive balance of colour and texture, reminiscent of festive holiday decorations.
 
 3. **Prepare the Dressing:** In a small bowl, combine the olive oil, honey, Dijon mustard, apple cider vinegar, and minced shallot. Season with salt and freshly ground black pepper. Whisk thoroughly until the ingredients are well combined and the dressing is lightly emulsified.
 
@@ -67,7 +68,7 @@ This festive winter salad brings together crisp seasonal greens, vibrant citrus,
 
 This versatile salad complements a variety of seasonal dishes and makes a beautiful addition to a festive meal.
 
-- **Main Courses:** Serve alongside roasted turkey, honey-glazed ham, or a vegetarian nut roast.
+- **Main Courses:** Serve alongside roasted turkey, honey-glazed ham, or a roast.
 - **Sides:** Pair with freshly baked dinner rolls, creamy mashed potatoes, or a warming butternut squash soup.
 - **Beverages:** A crisp white wine or sparkling water garnished with fresh citrus provides a refreshing accompaniment.
 

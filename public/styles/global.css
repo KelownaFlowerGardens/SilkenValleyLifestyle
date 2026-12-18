@@ -902,4 +902,14 @@ button:hover,
   background: var(--accent-dark);
   color: #ffffff;
 }
-
+/* Festive Christmas Salad Feature Image */
+.salad-feature-image {
+  display: block;
+  width: 100%;
+  max-width: 850px;
+  height: auto;
+  margin: 1.5rem auto 2rem;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+}

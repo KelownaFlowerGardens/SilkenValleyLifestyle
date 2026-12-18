@@ -913,3 +913,30 @@ button:hover,
   object-fit: cover;
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
 }
+.affiliate-button-wrap {
+  margin: 1.25rem 0;
+}
+
+.affiliate-button {
+  display: inline-block;
+  padding: .75rem 1.4rem;
+  background: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 25px;
+  color: #ffffff !important;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: background .2s ease, transform .2s ease;
+}
+
+.affiliate-button:hover {
+  background: var(--accent-dark);
+  color: #ffffff !important;
+  transform: translateY(-2px);
+}
+
+.affiliate-disclosure {
+  font-size: .85rem;
+  color: var(--muted);
+  margin-top: .5rem;
+}

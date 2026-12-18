@@ -940,3 +940,37 @@ button:hover,
   color: var(--muted);
   margin-top: .5rem;
 }
+/* Amazon Affiliate Button */
+.affiliate-button {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: var(--accent);
+  border: 1px solid var(--accent);
+  border-radius: 25px;
+  color: #ffffff !important;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none !important;
+  text-align: center;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.affiliate-button:hover {
+  background-color: var(--accent-dark);
+  border-color: var(--accent-dark);
+  color: #ffffff !important;
+  transform: translateY(-2px);
+}
+
+/* Affiliate Button Spacing */
+.affiliate-button-wrap {
+  margin: 1.25rem 0;
+  text-align: left;
+}
+
+/* Affiliate Disclosure */
+.affiliate-disclosure {
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}

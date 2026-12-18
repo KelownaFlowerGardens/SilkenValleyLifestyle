@@ -22,7 +22,6 @@ This festive winter salad brings together crisp seasonal greens, vibrant citrus,
 <div class="affiliate-button-wrap">
   <a
     class="affiliate-button"
-
   href="https://www.amazon.ca/dp/B0711RR73M?pf_rd_p=74d8946d-6fd5-4629-bffd-b0df65e80145&pf_rd_r=TQZ2VTXMJN51VYPB3W74&pd_rd_wg=9OFyu&pd_rd_w=4svyo&content-id=amzn1.sym.74d8946d-6fd5-4629-bffd-b0df65e80145&pd_rd_r=908b173d-82e9-4880-87fe-8ea2fae25166&sp_csd=d2lkZ2V0TmFtZT1zcF9kZXRhaWw&th=1&linkCode=ll2&tag=silkenvalleyl-20&linkId=c9b8b139134f1f6fdc5bdd8d9ecedc66&gaOptInStatus=true&ref_=as_li_ss_tl"
   target="_blank"
   rel="sponsored nofollow noopener"

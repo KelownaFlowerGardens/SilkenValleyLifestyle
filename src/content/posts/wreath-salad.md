@@ -19,6 +19,7 @@ draft: false
 This festive winter salad brings together crisp seasonal greens, vibrant citrus, creamy feta, and delicately sweetened pecans. Arranged in the shape of a wreath, it makes an elegant centrepiece for a holiday table.
 
 ## Recommended Item
+
 ```html
 <div class="affiliate-button-wrap">
   <a
@@ -55,12 +56,6 @@ This festive winter salad brings together crisp seasonal greens, vibrant citrus,
 - 1 tablespoon finely minced shallot
 - Salt and freshly ground black pepper, to taste
 
-## Necessary Tools
-
-- A large, preferably round, serving platter
-- A small mixing bowl
-- A whisk or fork
-- A sharp knife for preparing the ingredients
 
 ## Ingredient Variations and Substitutions
 

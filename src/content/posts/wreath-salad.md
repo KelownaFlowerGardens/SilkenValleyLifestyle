@@ -12,6 +12,12 @@ draft: false
 
 # Winter Salad Wreath
 
+<img
+  src="/images/wreath-salad.jpg"
+  alt="A Seasonal Recipe for Christmas"
+  class="salad-feature-image"
+/>
+
 This festive winter salad brings together crisp seasonal greens, vibrant citrus, jewel-like pomegranate seeds, creamy feta, and delicately sweetened pecans. Arranged in the shape of a wreath, it makes an elegant centrepiece for a holiday table.
 
 ## Ingredients

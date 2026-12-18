@@ -1,12 +1,10 @@
-
 ---
-title: "Winter Salad Wreath"
-description: "An elegant winter salad wreath featuring fresh citrus, pomegranate seeds, creamy feta, candied pecans, and a delicate honey-Dijon dressing. A beautiful addition to the holiday table."
+title: "Festive Christmas Salad"
+description: "A beautiful Christmas wreath salad featuring fresh greens, citrus, cranberries, feta, and toasted walnuts."
 pubDate: 2026-12-18
-category: 
--recipes
--seasonal
--recents
+category:
+  - recipes
+  - seasonal
 draft: false
 ---
 

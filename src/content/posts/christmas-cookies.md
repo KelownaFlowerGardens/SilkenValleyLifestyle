@@ -12,11 +12,10 @@ draft: false
 # Christmas 2026 Cookie Collection 
 
 <img
-  src="christmas-cookies.jpg"
-  alt=""
+  src="/images/christmas-cookies.jpg"
+  alt="Christmas 2026 collection of festive cookies"
   class="cake-feature-image"
 />
-
 
 **Recommended Baking Equipment**
 <div class="affiliate-button-wrap">

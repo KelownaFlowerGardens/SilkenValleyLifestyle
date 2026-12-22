@@ -20,36 +20,36 @@ draft: false
 ---
 <div class="recipe-jump-buttons">
 
-  <a href="#1.-swedish-dainties" class="recipe-jump-button">
-    1. Swedish Dainties
+  <a href="#swedish-dainties" class="recipe-jump-button">
+    Swedish Dainties
   </a>
 
-  <a href="#2.-white-chocolate-cranberry" class="recipe-jump-button">
-    2. White Chocolate Cranberry Cookies
+  <a href="#white-chocolate-cranberry" class="recipe-jump-button">
+    White Chocolate Cranberry Cookies
   </a>
 
-  <a href="#3.-snickerdoodles" class="recipe-jump-button">
-    3. Snickerdoodles
+  <a href="#snickerdoodles" class="recipe-jump-button">
+    Snickerdoodles
   </a>
 
-  <a href="#4.-red-velvet-cookies" class="recipe-jump-button">
-    4. Red Velvet Cookies
+  <a href="#red-velvet-cookies" class="recipe-jump-button">
+    Red Velvet Cookies
   </a>
 
-  <a href="#5.-snowball-cookies" class="recipe-jump-button">
-    5. Snowball Cookies
+  <a href="#snowball-cookies" class="recipe-jump-button">
+    Snowball Cookies
   </a>
 
-  <a href="#6.-crispy-marshmallow-cookies" class="recipe-jump-button">
-    6. Crispy Marshmallow Cookies
+  <a href="#crispy-marshmallow-cookies" class="recipe-jump-button">
+    Crispy Marshmallow Cookies
   </a>
 
-  <a href="#7.-soft-molasses-cookies" class="recipe-jump-button">
-    7. Soft Molasses Cookies
+  <a href="#soft-molasses-cookies" class="recipe-jump-button">
+    Soft Molasses Cookies
   </a>
 
-  <a href="#8.-double-chocolate-crinkles" class="recipe-jump-button">
-    8. Double Chocolate Crinkle Cookies
+  <a href="#double-chocolate-crinkles" class="recipe-jump-button">
+    Double Chocolate Crinkle Cookies
   </a>
 
 </div>
@@ -71,7 +71,7 @@ draft: false
 
 ---
 
-## 1. Swedish Dainties 
+## Swedish Dainties 
 
 These delicate jam cookies are a delightful addition to any festive baking collection. Made with a light, buttery shortbread dough delicately flavoured with vanilla, each cookie is filled with sweet raspberry jam and finished with a light drizzle of chocolate.
 
@@ -159,7 +159,7 @@ ng assembly.
 ---
 
 
-# 2. White Chocolate Cranberry Cookies
+# White Chocolate Cranberry Cookies
 
 These soft-baked white chocolate cranberry cookies offer an elegant balance of delicate sweetness and festive flavour. Their tender, chewy centres are beautifully complemented by the creamy richness of white chocolate and the subtle tartness of dried cranberries.
 
@@ -242,7 +242,7 @@ Transfer the cookies carefully to a wire cooling rack and allow them to cool com
 ---
 
 
-# 3. Snickerdoodles
+# Snickerdoodles
 
 This excellent confection recipes offers the simple, freshly baked snickerdoodle. These generously thick, wonderfully soft cookies are delicately coated in fragrant cinnamon sugar, creating a pleasing balance of sweetness and warm spice.
 
@@ -326,7 +326,7 @@ Leave to cool completely before serving or storing.
 ---
 
 
-# 4. Red Velvet Cookies
+# Red Velvet Cookies
 
 These elegant red velvet kiss cookies offer a festive interpretation of the traditional chocolate cookie. Their rich crimson hue, delicate cocoa notes, and wonderfully tender centres make them a particularly beautiful addition to a Christmas baking collection.
 
@@ -430,7 +430,7 @@ Remove from the freezer and allow the cookies to return to a suitable serving te
 
 
 
-# 5. Snowball Cookies
+# Snowball Cookies
 
 These buttery snowball cookies, finished with a generous dusting of confectioners' sugar, are a timeless favourite during the Christmas season. Their tender, delicately crumbly texture and subtle notes of vanilla make them a particularly delightful accompaniment to a freshly brewed cup of tea or coffee.
 
@@ -516,7 +516,7 @@ Once cooled, roll them in the confectioners' sugar a second time. This additiona
 
 
 
-# 6. Crispy Marshmallow Cookies
+# Crispy Marshmallow Cookies
 
 These brown butter marshmallow crispy cookies offer a delightful interpretation of the traditional crispy rice confection, combining its nostalgic appeal with the richness and warmth of a freshly baked cookie. Nutty brown butter imparts a distinctive depth of flavour, while miniature marshmallows create delicate pockets of soft, caramel-like sweetness throughout. The addition of crisp rice cereal provides a pleasing contrast in texture, resulting in a cookie that is wonderfully chewy, delicately crisp, and richly indulgent.
 
@@ -601,7 +601,7 @@ Arrange the cookies on a pretty serving plate alongside coffee, tea, or a glass 
 ---
 
 
-# 7. Soft Molasses Cookies
+# Soft Molasses Cookies
 
 These super tender molasses cookies are distinguished by their rich flavour and harmonious blend of warming spices. The deep, distinctive sweetness of molasses is beautifully complemented by fragrant ginger, cinnamon, cloves, and nutmeg, resulting in a delicately spiced confection with a wonderfully soft and chewy centre.
 
@@ -688,7 +688,7 @@ Once completely cooled, store the cookies in an airtight container at room tempe
 ---
 
 
-# 8. Double Chocolate Crinkle Cookies
+# Double Chocolate Crinkle Cookies
 
 These indulgent double chocolate crinkle cookies are distinguished by their rich cocoa flavour and exceptionally fudgy texture, making them a splendid addition to any festive baking collection. With the soft, decadent consistency of a traditional brownie and the added richness of semi-sweet chocolate chips, each cookie offers a delightful contrast between its tender centre and delicately crisp, sugar-dusted exterior.
 

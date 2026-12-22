@@ -36,7 +36,7 @@ draft: false
 
 <h2 id="double-chocolate-crinkles">8. Double Chocolate Crinkle Cookies</h2>
 </div>
----
+
 
 **Recommended Baking Equipment**
 <div class="affiliate-button-wrap">

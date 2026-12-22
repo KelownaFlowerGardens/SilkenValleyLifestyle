@@ -19,18 +19,23 @@ draft: false
 
 ---
 
-
 <div class="recipe-jump-buttons">
-  <a href="#swedish-dainties" class="recipe-jump-button">1. Swedish Dainties</a>
-  <a href="#white-chocolate-cranberry" class="recipe-jump-button">2. White Chocolate Cranberry</a>
-  <a href="#snickerdoodles" class="recipe-jump-button">3. Snickerdoodles</a>
-  <a href="#red-velvet-cookies" class="recipe-jump-button">4. Red Velvet Cookies</a>
-  <a href="#snowball-cookies" class="recipe-jump-button">5. Snowball Cookies</a>
-  <a href="#crispy-marshmallow-cookies" class="recipe-jump-button">6. Crispy Marshmallow Cookies</a>
-  <a href="#soft-molasses-cookies" class="recipe-jump-button">7. Soft Molasses Cookies</a>
-  <a href="#double-chocolate-crinkles" class="recipe-jump-button">8. Double Chocolate Crinkles</a>
-</div>
+<h2 id="swedish-dainties">1. Swedish Dainties</h2>
 
+<h2 id="white-chocolate-cranberry">2. White Chocolate Cranberry Cookies</h2>
+
+<h2 id="snickerdoodles">3. Snickerdoodles</h2>
+
+<h2 id="red-velvet-cookies">4. Red Velvet Cookies</h2>
+
+<h2 id="snowball-cookies">5. Snowball Cookies</h2>
+
+<h2 id="crispy-marshmallow-cookies">6. Crispy Marshmallow Cookies</h2>
+
+<h2 id="soft-molasses-cookies">7. Soft Molasses Cookies</h2>
+
+<h2 id="double-chocolate-crinkles">8. Double Chocolate Crinkle Cookies</h2>
+</div>
 ---
 
 **Recommended Baking Equipment**

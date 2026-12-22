@@ -120,7 +120,7 @@ ng assembly.
 ---
 
 
-# 2. Soft-Baked White Chocolate Cranberry Cookies
+# 2. White Chocolate Cranberry Cookies
 
 These soft-baked white chocolate cranberry cookies offer an elegant balance of delicate sweetness and festive flavour. Their tender, chewy centres are beautifully complemented by the creamy richness of white chocolate and the subtle tartness of dried cranberries.
 
@@ -199,15 +199,6 @@ Allow the cookies to rest on the baking sheets for five minutes.
 While they are still warm, gently press a few additional white chocolate chips and dried cranberries into the tops of the cookies. This optional finishing touch gives them an especially attractive appearance.
 
 Transfer the cookies carefully to a wire cooling rack and allow them to cool completely.
-
-## Storage
-
-Store the cooled cookies in an airtight container at room temperature for up to one week.
-
-For the best texture, ensure the cookies have cooled completely before placing them in storage.
-
-These soft-baked white chocolate cranberry cookies are a wonderful addition to a festive baking collection. With their delicate vanilla fragrance, creamy white chocolate, and bright cranberry flavour, they are sure to become a favourite throughout the holiday season.
-
 
 ---
 
@@ -292,15 +283,6 @@ While still warm, gently press each cookie with the back of a spoon or fork to f
 Allow the cookies to rest on the baking sheets for approximately 10 minutes before transferring them to a wire cooling rack.
 
 Leave to cool completely before serving or storing.
-
-## Storage
-
-Store the cooled cookies in an airtight container at room temperature for up to seven days.
-
-Proper storage helps preserve their wonderfully soft texture and delicate cinnamon flavour.
-
-These soft and thick snickerdoodles are a lovely addition to a Christmas cookie assortment, an afternoon tea table, or a simple homemade baking selection. Their delicate cinnamon aroma and tender texture make them a perennial favourite worth returning to throughout the year.
-
 
 ---
 
@@ -489,15 +471,6 @@ Transfer the cookies to wire cooling racks and allow them to cool completely.
 
 Once cooled, roll them in the confectioners' sugar a second time. This additional coating creates the beautiful, snowy finish characteristic of traditional snowball cookies.
 
-## Storage
-
-Store the completely cooled cookies in an airtight container at room temperature for up to one week.
-
-For the prettiest presentation, you may wish to give them a light additional dusting of confectioners' sugar just before serving.
-
-These classic snowball cookies are a beautiful addition to a Christmas baking assortment. With their delicate texture, buttery flavour, and generous coating of confectioners' sugar, they bring a little sweetness and festive charm to the holiday table.
-
-
 
 ---
 
@@ -584,10 +557,6 @@ Allow the cookies to rest on the baking sheet for 10 minutes before carefully tr
 ## Serving Suggestions
 
 Arrange the cookies on a pretty serving plate alongside coffee, tea, or a glass of cold milk. Their buttery flavour and delicate crunch make them a lovely addition to a Christmas cookie assortment, holiday gathering, or afternoon treat.
-
-## Storage
-
-Once completely cooled, store the cookies in an airtight container at room temperature for up to 1 week.
 
 
 ---

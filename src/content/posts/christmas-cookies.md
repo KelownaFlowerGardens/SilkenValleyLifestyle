@@ -1,5 +1,5 @@
 ---
-title: "Chritmas Cookies 2026"
+title: "Christmas Cookies 2026"
 description: "A collection of the cookies I baked for the family this Christmas"
 pubDate: 2026-12-21
 category:

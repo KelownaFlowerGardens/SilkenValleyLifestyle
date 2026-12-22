@@ -12,7 +12,7 @@ draft: false
 # Christmas 2026 Cookie Collection 
 
 <img
-  src=".jpg"
+  src="christmas-cookies.jpg"
   alt=""
   class="cake-feature-image"
 />

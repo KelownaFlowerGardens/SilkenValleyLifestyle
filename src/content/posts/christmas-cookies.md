@@ -17,6 +17,22 @@ draft: false
   class="cake-feature-image"
 />
 
+---
+
+
+<div class="recipe-jump-buttons">
+  <a href="#swedish-dainties" class="recipe-jump-button">1. Swedish Dainties</a>
+  <a href="#white-chocolate-cranberry" class="recipe-jump-button">2. White Chocolate Cranberry</a>
+  <a href="#snickerdoodles" class="recipe-jump-button">3. Snickerdoodles</a>
+  <a href="#red-velvet-cookies" class="recipe-jump-button">4. Red Velvet Cookies</a>
+  <a href="#snowball-cookies" class="recipe-jump-button">5. Snowball Cookies</a>
+  <a href="#crispy-marshmallow-cookies" class="recipe-jump-button">6. Crispy Marshmallow Cookies</a>
+  <a href="#soft-molasses-cookies" class="recipe-jump-button">7. Soft Molasses Cookies</a>
+  <a href="#double-chocolate-crinkles" class="recipe-jump-button">8. Double Chocolate Crinkles</a>
+</div>
+
+---
+
 **Recommended Baking Equipment**
 <div class="affiliate-button-wrap">
   <a

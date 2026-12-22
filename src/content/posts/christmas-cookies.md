@@ -20,36 +20,36 @@ draft: false
 ---
 <div class="recipe-jump-buttons">
 
-  <a href="#swedish-dainties" class="recipe-jump-button">
-    Swedish Dainties
+  <a href="#1.-swedish-dainties" class="recipe-jump-button">
+    1. Swedish Dainties
   </a>
 
-  <a href="#white-chocolate-cranberry" class="recipe-jump-button">
-    White Chocolate Cranberry Cookies
+  <a href="#2.-white-chocolate-cranberry" class="recipe-jump-button">
+    2. White Chocolate Cranberry Cookies
   </a>
 
-  <a href="#snickerdoodles" class="recipe-jump-button">
-    Snickerdoodles
+  <a href="#3.-snickerdoodles" class="recipe-jump-button">
+    3. Snickerdoodles
   </a>
 
-  <a href="#red-velvet-cookies" class="recipe-jump-button">
-    Red Velvet Cookies
+  <a href="#4.-red-velvet-cookies" class="recipe-jump-button">
+    4. Red Velvet Cookies
   </a>
 
-  <a href="#snowball-cookies" class="recipe-jump-button">
-    Snowball Cookies
+  <a href="#5.-snowball-cookies" class="recipe-jump-button">
+    5. Snowball Cookies
   </a>
 
-  <a href="#crispy-marshmallow-cookies" class="recipe-jump-button">
-    Crispy Marshmallow Cookies
+  <a href="#6.-crispy-marshmallow-cookies" class="recipe-jump-button">
+    6. Crispy Marshmallow Cookies
   </a>
 
-  <a href="#soft-molasses-cookies" class="recipe-jump-button">
-    Soft Molasses Cookies
+  <a href="#7.-soft-molasses-cookies" class="recipe-jump-button">
+    7. Soft Molasses Cookies
   </a>
 
-  <a href="#double-chocolate-crinkles" class="recipe-jump-button">
-    Double Chocolate Crinkle Cookies
+  <a href="#8.-double-chocolate-crinkles" class="recipe-jump-button">
+    8. Double Chocolate Crinkle Cookies
   </a>
 
 </div>

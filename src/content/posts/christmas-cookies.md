@@ -60,6 +60,7 @@ Their delicate texture and lovely balance of flavours make them particularly app
 ### For the Icing
 
 - 1 cup (120 g) white chocolate chips
+- 1 tbsp milk
 
 ## Preparation
 
@@ -109,7 +110,7 @@ Leave to cool completely, for at least 30 minutes, before adding the icing.
 
 In a small bowl, add white chocolate chips in a microwave for 20 second intervals, stirring between until smooth.
 
-Using a spoon or small whisk, gently drizzle the icing over the cooled cookies.
+Using a spoon or small whisk, add milk and mix until easily able to gently drizzle the icing over the cooled cookies.
 
 Allow the icing to set for approximately one hour before serving or storing.
 
@@ -121,9 +122,9 @@ ng assembly.
 
 # 2. Soft-Baked White Chocolate Cranberry Cookies
 
-These soft-baked white chocolate cranberry cookies are a delightful combination of delicate sweetness and festive flavour. Their wonderfully tender, chewy centres are complemented by creamy white chocolate morsels and the pleasantly tart flavour of dried cranberries.
+These soft-baked white chocolate cranberry cookies offer an elegant balance of delicate sweetness and festive flavour. Their tender, chewy centres are beautifully complemented by the creamy richness of white chocolate and the subtle tartness of dried cranberries.
 
-Enriched with brown sugar and fragrant vanilla, each cookie has a beautifully soft texture and lightly golden edges. They are particularly lovely during the Christmas season, making a welcome addition to a holiday cookie platter, an afternoon tea, or a homemade assortment of seasonal treats.
+Made with brown sugar and pure vanilla, each cookie has a wonderfully soft texture, a rich flavour, and delicately golden edges. Particularly suited to the Christmas season, they make a charming addition to a festive cookie platter, an afternoon tea, or a thoughtfully prepared assortment of homemade holiday confections.
 
 ## Recipe 
 
@@ -213,10 +214,9 @@ These soft-baked white chocolate cranberry cookies are a wonderful addition to a
 
 # 3. Snickerdoodles
 
-Few homemade treats are quite as comforting as a freshly baked snickerdoodle. These wonderfully soft and thick cookies are coated in a fragrant cinnamon-sugar mixture, creating a delicate sweetness and a beautifully spiced exterior.
+This excellent confection recipes offers the simple, freshly baked snickerdoodle. These generously thick, wonderfully soft cookies are delicately coated in fragrant cinnamon sugar, creating a pleasing balance of sweetness and warm spice.
 
-With their tender centres, lightly golden edges, and subtle vanilla flavour, they are a timeless addition to any baking collection. Best of all, the dough requires no refrigeration, making these delightful cookies an excellent choice when you wish to prepare something special without a lengthy wait.
-
+Their tender centres, lightly golden edges, and subtle notes of vanilla make them a timeless addition to any baking collection. Requiring no refrigeration before baking, they are also an excellent choice when preparing an elegant homemade treat without the need for an extended waiting period.
 ## Recipe
 
 - **Preparation Time:** 20 minutes
@@ -305,12 +305,11 @@ These soft and thick snickerdoodles are a lovely addition to a Christmas cookie 
 ---
 
 
-# 4. Red Velvet Kiss Cookies
+# 4. Red Velvet Cookies
 
-These charming red velvet kiss cookies bring a touch of festive elegance to the traditional chocolate cookie. With their rich red colour, delicate cocoa flavour, and wonderfully soft centres, they make a beautiful addition to a Christmas baking collection.
+These elegant red velvet kiss cookies offer a festive interpretation of the traditional chocolate cookie. Their rich crimson hue, delicate cocoa notes, and wonderfully tender centres make them a particularly beautiful addition to a Christmas baking collection.
 
-Each cookie is rolled in sugar before baking, creating a lightly crisp exterior that contrasts beautifully with its tender centre. A smooth chocolate kiss is then nestled into the middle, providing a delightful finishing touch.
-
+Each cookie is gently coated in sugar before baking, creating a delicate, lightly crisp exterior that contrasts beautifully with its soft interior. A smooth chocolate kiss is then placed at the centre of each warm cookie, providing a refined finishing touch and an indulgent complement to the subtle cocoa flavour.
 Perfect for holiday gatherings, Christmas cookie exchanges, or sharing with family and friends, these pretty little treats are as lovely to present as they are to enjoy.
 
 ## Recipe 
@@ -405,27 +404,18 @@ Place the plates in the freezer for approximately 10 minutes. This brief chillin
 
 Remove from the freezer and allow the cookies to return to a suitable serving temperature.
 
-## Storage
-
-Store the completely cooled cookies in an airtight container at room temperature for up to one week.
-
-Arrange them carefully when storing to protect the chocolate centres and preserve their attractive appearance.
-
-These red velvet kiss cookies are a particularly festive addition to a Christmas dessert table. Their beautiful colour, delicate chocolate flavour, and charming chocolate centres make them a delightful treat to share throughout the holiday season.
-
 
 ---
 
 
 
-# 5. Classic Snowball Cookies
+# 5. Snowball Cookies
 
-Delicate, buttery, and beautifully dusted with confectioners' sugar, these classic snowball cookies are a cherished favourite during the Christmas season. Their tender, crumbly texture and subtle vanilla fragrance make them particularly delightful alongside a cup of tea or coffee.
+These buttery snowball cookies, finished with a generous dusting of confectioners' sugar, are a timeless favourite during the Christmas season. Their tender, delicately crumbly texture and subtle notes of vanilla make them a particularly delightful accompaniment to a freshly brewed cup of tea or coffee.
 
-Made with just a handful of simple ingredients, these charming little cookies are wonderfully easy to prepare. Finely chopped toasted pecans may be added for a delicate nutty flavour, although they are equally delicious without them.
+Prepared with a modest selection of simple ingredients, these charming confections are as effortless to make as they are pleasing to serve. Finely chopped, toasted pecans may be incorporated to impart a gentle nuttiness and added texture, although the cookies are equally exquisite when prepared without them.
 
-Once baked, the cookies are gently coated in confectioners' sugar, creating their familiar snow-covered appearance and an irresistible melt-in-your-mouth finish.
-
+Once baked, each cookie is carefully coated in confectioners' sugar, creating its characteristic snow-white appearance and a wonderfully delicate, melt-in-the-mouth finish.
 ## Recipe 
 
 - **Preparation Time:** 45 minutes
@@ -514,11 +504,11 @@ These classic snowball cookies are a beautiful addition to a Christmas baking as
 
 
 
-# 6. Brown Butter Marshmallow Crispy Cookies
+# 6. Crispy Marshmallow Cookies
 
-These brown butter marshmallow crispy cookies bring together the nostalgic charm of a classic crispy rice treat with the rich, comforting flavour of a freshly baked cookie. Nutty brown butter lends a wonderful depth, while miniature marshmallows create soft, caramel-like pockets throughout. Crisp rice cereal adds a delicate crunch, resulting in a cookie that is at once chewy, crisp, and wonderfully indulgent.
+These brown butter marshmallow crispy cookies offer a delightful interpretation of the traditional crispy rice confection, combining its nostalgic appeal with the richness and warmth of a freshly baked cookie. Nutty brown butter imparts a distinctive depth of flavour, while miniature marshmallows create delicate pockets of soft, caramel-like sweetness throughout. The addition of crisp rice cereal provides a pleasing contrast in texture, resulting in a cookie that is wonderfully chewy, delicately crisp, and richly indulgent.
 
-For the best texture, the shaped cookie dough is frozen before baking. This helps the cookies maintain their shape and prevents the marshmallows from melting too quickly in the oven.
+For an especially pleasing texture, the shaped cookie dough is frozen before baking. This essential step helps the cookies retain their shape during baking while preventing the marshmallows from melting too quickly, allowing their soft, sweet pockets to remain beautifully distinct.
 
 **Prep Time:** 1 hour, 30 minutes  
 **Cook Time:** 15 minutes  
@@ -605,9 +595,9 @@ Once completely cooled, store the cookies in an airtight container at room tempe
 
 # 7. Soft Molasses Cookies
 
-Rich, warmly spiced, and wonderfully tender, these seriously soft molasses cookies are a delightful addition to any collection of homemade treats. Their deep molasses flavour is complemented by fragrant ginger, cinnamon, cloves, and nutmeg, creating a beautifully balanced cookie with a soft, chewy centre.
+These super tender molasses cookies are distinguished by their rich flavour and harmonious blend of warming spices. The deep, distinctive sweetness of molasses is beautifully complemented by fragrant ginger, cinnamon, cloves, and nutmeg, resulting in a delicately spiced confection with a wonderfully soft and chewy centre.
 
-Each cookie is rolled in granulated sugar before baking, giving the finished edges a delicate sparkle and the tops their characteristic crackled appearance. Allowing the dough to chill before baking helps develop the flavour and produces a lovely, tender texture.
+Before baking, each portion of dough is gently rolled in granulated sugar, imparting a subtle sparkle to the exterior and creating the cookies' characteristic crackled appearance. Allowing the dough to rest in the refrigerator enhances the depth of flavour while contributing to their beautifully tender texture.
 
 **Prep Time:** 1 hour, 45 minutes  
 **Cook Time:** 12 minutes  
@@ -692,9 +682,9 @@ Once completely cooled, store the cookies in an airtight container at room tempe
 
 # 8. Double Chocolate Crinkle Cookies
 
-Rich, deeply chocolatey, and wonderfully fudgy, these double chocolate crinkle cookies are a delightful addition to the holiday baking season. With the tender, indulgent texture of a brownie and the irresistible sweetness of chocolate chips, each cookie offers a delicious contrast between its soft centre and delicate, sugar-dusted exterior.
+These indulgent double chocolate crinkle cookies are distinguished by their rich cocoa flavour and exceptionally fudgy texture, making them a splendid addition to any festive baking collection. With the soft, decadent consistency of a traditional brownie and the added richness of semi-sweet chocolate chips, each cookie offers a delightful contrast between its tender centre and delicately crisp, sugar-dusted exterior.
 
-A generous coating of confectioners' sugar creates the signature crinkled appearance as the cookies spread in the oven. Chilling the dough is essential: it allows the chocolate flavours to develop, makes the sticky dough easier to handle, and helps the cookies maintain their lovely shape as they bake.
+A generous coating of confectioners' sugar lends the cookies their characteristic snow-kissed appearance, forming an attractive crinkled finish as they expand during baking. Chilling the dough is an essential step, allowing the chocolate flavours to deepen while firming the mixture for easier handling and helping the cookies retain their shape as they bake.
 
 **Prep Time:** 3 hours, 20 minutes  
 **Cook Time:** 12 minutes  
@@ -772,15 +762,5 @@ Allow the cookies to rest on the baking sheet for 5 minutes before carefully tra
 The cookies will settle and slightly deflate as they cool, revealing their characteristic crinkled tops and rich chocolate centres.
 
 Allow to cool completely before serving.
-
-## Suggestions
-
-Arrange these beautiful chocolate crinkle cookies on a festive serving platter, perhaps alongside vanilla shortbread, ginger cookies, and other Christmas favourites. They are especially delicious with freshly brewed coffee, tea, or a glass of cold milk.
-
-Their snowy confectioners' sugar coating makes them a particularly lovely addition to a holiday dessert table or a homemade cookie gift box.
-
-## Storage
-
-Once completely cooled, store the cookies in an airtight container at room temperature for up to 1 week.
 
 

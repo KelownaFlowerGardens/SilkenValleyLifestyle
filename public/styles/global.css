@@ -975,7 +975,7 @@ button:hover,
   color: var(--muted);
 }
 /* =========================================
-   Baking Page – Recipe Jump Buttons
+   Baking Page - Recipe Jump Buttons
 ========================================= */
 
 .recipe-jump-buttons {
@@ -989,16 +989,17 @@ button:hover,
 
 .recipe-jump-button {
   display: inline-block;
-  padding: 0.7rem 1.3rem;
+  padding: 0.75rem 1.35rem;
   background-color: var(--accent);
   border: 1px solid var(--accent);
   border-radius: 25px;
   color: #ffffff !important;
   font-size: 0.9rem;
   font-weight: 600;
-  text-align: center;
   text-decoration: none !important;
+  text-align: center;
   transition: background-color 0.2s ease,
+              border-color 0.2s ease,
               transform 0.2s ease;
 }
 
@@ -1009,7 +1010,7 @@ button:hover,
   transform: translateY(-2px);
 }
 
-/* Smooth scrolling to recipes */
+/* Smooth scrolling to cookie recipes */
 
 html {
   scroll-behavior: smooth;
@@ -1019,10 +1020,10 @@ html {
 
 h1[id],
 h2[id] {
-  scroll-margin-top: 110px;
+  scroll-margin-top: 100px;
 }
 
-/* Mobile button layout */
+/* Mobile button spacing */
 
 @media (max-width: 600px) {
   .recipe-jump-buttons {
@@ -1030,7 +1031,7 @@ h2[id] {
   }
 
   .recipe-jump-button {
+    padding: 0.65rem 1rem;
     font-size: 0.85rem;
-    padding: 0.6rem 1rem;
   }
 }

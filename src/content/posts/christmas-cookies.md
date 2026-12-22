@@ -48,7 +48,7 @@ draft: false
     Soft Molasses Cookies
   </a>
 
-  <a href="#double-chocolate-crinkles" class="recipe-jump-button">
+  <a href="#double-chocolate-crinkle-cookies" class="recipe-jump-button">
     Double Chocolate Crinkle Cookies
   </a>
 
